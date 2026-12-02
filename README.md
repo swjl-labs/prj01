@@ -4,6 +4,7 @@ Build repo for the PM copilot (ADR-03: one platform repo, plus one repo per buil
 
 - **Platform and shared rules:** [swjl-labs/ai-platform](https://github.com/swjl-labs/ai-platform). Read its `CLAUDE.md` first.
 - **Deploys:** Vercel project `prj01` (team `swjl`), functions in `sin1` (Singapore).
+- **Merging:** merges go through the merge queue (since 02/12/2026).
 - **Data:** schema `app_prj01` in the shared Supabase project `ai-platform`.
 
 ## Release 1 (prj01-R1)
